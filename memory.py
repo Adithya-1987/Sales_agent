@@ -1,6 +1,6 @@
 """Persistent memory for the sales agent, backed by Hindsight.
 
-All customers share a single Hindsight memory bank (``sales-agent``). Each
+All customers share a single Hindsight memory bank (``acme-demo-live``). Each
 customer's memories are kept separate *within* that bank by tagging every
 memory with ``customer:<slug>`` and filtering recalls by the same tag.
 
@@ -12,13 +12,14 @@ Public API:
 import atexit
 import os
 import re
+from concurrent.futures import ThreadPoolExecutor
 
 from dotenv import load_dotenv
 from hindsight_client import Hindsight
 
 load_dotenv()
 
-BANK_ID = "sales-agent"
+BANK_ID = "acme-demo-live"
 
 _API_KEY = os.getenv("HINDSIGHT_API_KEY")
 _BASE_URL = os.getenv("HINDSIGHT_BASE_URL")
@@ -31,8 +32,30 @@ if not _API_KEY or not _BASE_URL:
 _client = Hindsight(base_url=_BASE_URL, api_key=_API_KEY)
 _bank_ready = False
 
+# Hindsight's sync client drives aiohttp on its own event loop internally.
+# Calling it from Streamlit's script thread (which already has a running asyncio
+# loop) raises "RuntimeError: Timeout context manager should be used inside a
+# task". Routing every client call through one dedicated worker thread -- which
+# has no running loop -- avoids that. A single worker keeps calls serialized and
+# lets the client reuse one loop safely.
+_executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="hindsight")
+
+
+def _call(fn, *args, **kwargs):
+    """Run a Hindsight client call in the dedicated worker thread."""
+    return _executor.submit(fn, *args, **kwargs).result()
+
+
+def _shutdown() -> None:
+    try:
+        _call(_client.close)
+    except Exception:
+        pass
+    _executor.shutdown(wait=False)
+
+
 # Release the underlying aiohttp connection pool on exit.
-atexit.register(lambda: _client.close())
+atexit.register(_shutdown)
 
 
 def _customer_tag(customer: str) -> str:
@@ -47,7 +70,8 @@ def _ensure_bank() -> None:
     if _bank_ready:
         return
     try:
-        _client.create_bank(
+        _call(
+            _client.create_bank,
             bank_id=BANK_ID,
             name="Sales Agent",
             mission="Remember what each customer cares about across sales calls.",
@@ -61,7 +85,8 @@ def _ensure_bank() -> None:
 def save_memory(customer: str, notes: str) -> None:
     """Store ``notes`` about ``customer`` in the shared bank, tagged to them."""
     _ensure_bank()
-    _client.retain(
+    _call(
+        _client.retain,
         bank_id=BANK_ID,
         content=notes,
         context=f"Sales call notes for {customer}",
@@ -76,7 +101,8 @@ def recall_memory(customer: str) -> str:
     excludes any untagged memory), so customers never bleed into each other.
     """
     _ensure_bank()
-    resp = _client.recall(
+    resp = _call(
+        _client.recall,
         bank_id=BANK_ID,
         query=(
             f"Everything known about {customer}: their priorities, blockers, "

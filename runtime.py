@@ -26,7 +26,7 @@ drafter = ModelConfig(
     provider="groq",
     cost=0.0,
     api_key=GROQ_API_KEY,
-    max_tokens=512,
+    max_tokens=2048,
     quality_score=0.7
 )
 
@@ -35,7 +35,7 @@ verifier = ModelConfig(
     provider="groq",
     cost=0.0,
     api_key=GROQ_API_KEY,
-    max_tokens=512,
+    max_tokens=2048,
     quality_score=0.9
 )
 
@@ -84,7 +84,7 @@ async def _ask_ai_async(prompt: str, retries: int = 2, force_escalate: bool = Fa
                 
                 import time as time_module
                 start = time_module.time()
-                result = await forced_agent.run(prompt, max_tokens=512)
+                result = await forced_agent.run(prompt, max_tokens=2048)
                 elapsed_ms = (time_module.time() - start) * 1000
                 
                 # Modify result to show it was forced escalation
@@ -108,7 +108,7 @@ async def _ask_ai_async(prompt: str, retries: int = 2, force_escalate: bool = Fa
                 return forced_result.content
             else:
                 # Normal cascade behavior
-                result = await agent.run(prompt, max_tokens=512)
+                result = await agent.run(prompt, max_tokens=2048)
                 _log_decision(prompt, result, error=None)
                 return result.content
                 
