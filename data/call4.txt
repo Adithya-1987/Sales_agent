@@ -1,0 +1,21 @@
+Call 4 — Acme Corp — Security Review
+Date: March 27
+Participants: Jordan (DataFlow Sales), Sarah Chen (Acme, IT Security Lead)
+
+Jordan: Mike couldn't make it today, so it's just us. He told me to tell you the budget is approved on Acme's side — finance signed off with the discount. So price is officially handled.
+
+Sarah: Good. Then it's all on the security review now, which is my call. Did you get the SOC2 Type 2?
+
+Jordan: We do have a Type 2 report — I'm sending it over right after this call. It covers the last 12 months.
+
+Sarah: That's a big step. What about data residency?
+
+Jordan: This is where I have to be honest. Right now we can guarantee in-region processing on our Enterprise plan, but not on the tier you're on. To get the residency guarantee, you'd need to move up a tier.
+
+Sarah: So the residency control I require is gated behind a higher plan. I need to understand the exact cost of that, because that changes the budget Mike just approved.
+
+Jordan: Understood. I'll get you the Enterprise pricing and the residency documentation.
+
+Sarah: To be clear Jordan — I'm the one who signs off here. Mike owns the budget, but if security doesn't pass, there's no deal. Get me the residency guarantee in writing and the deletion policy, and I can move this forward quickly.
+
+Jordan: Crystal clear. You'll have all of it this week.

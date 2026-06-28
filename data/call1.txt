@@ -1,0 +1,21 @@
+Call 1 — Acme Corp — Discovery Call
+Date: March 3
+Participants: Jordan (DataFlow Sales), Mike Reynolds (Acme, VP Operations)
+
+Jordan: Thanks for taking the time, Mike. I know you've been looking at workflow automation tools. Where are things today?
+
+Mike: Honestly we're drowning in manual handoffs. Ops team is spending maybe 15 hours a week just moving data between systems. It's painful.
+
+Jordan: That's exactly what we solve. Most teams your size cut that to under 2 hours. Did you get a chance to look at our pricing?
+
+Mike: I did, and that's my first concern. You're at $4,800 a month for the tier we'd need. That's a big jump from what we budgeted. Frankly it feels expensive.
+
+Jordan: I hear that a lot at first. When you factor in the 13 hours a week you're getting back, the ROI usually lands in 3 to 4 months.
+
+Mike: Maybe. Look, the price is the headline issue for me right now. I'd need to see real numbers before I take this upstairs.
+
+Jordan: Totally fair. Let me put together an ROI breakdown for your team size. Who else should be in the room for the next conversation?
+
+Mike: Let me think on that. Send me the numbers first and we'll go from there.
+
+Jordan: Will do. I'll follow up this week.

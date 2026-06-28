@@ -1,0 +1,25 @@
+Call 3 — Acme Corp — Pricing & Security
+Date: March 19
+Participants: Jordan (DataFlow Sales), Mike Reynolds (Acme, VP Operations), Sarah Chen (Acme, IT Security Lead)
+
+Jordan: I've got news on price. I got approval to offer you 15% off the first year — that brings you to about $4,080 a month. I want to make the budget conversation easy.
+
+Mike: That actually helps a lot. With that discount I think I can get this through finance. Honestly Jordan, the price was my big worry and you've mostly addressed it.
+
+Jordan: Great — so are we in a position to move forward?
+
+Sarah: Not yet. I still don't have what I need on security. You told me you're SOC2, but when I asked for the report, your team sent a SOC2 Type 1. We require Type 2 for any vendor touching customer PII.
+
+Jordan: Ah — let me check whether we have a Type 2 available.
+
+Sarah: And the data residency question is still open. Our compliance policy requires customer data stays in-region. If you can't guarantee that, this can't go forward regardless of price.
+
+Mike: Sarah, is this really a blocker? The discount makes this a great deal.
+
+Sarah: Mike, it doesn't matter how good the deal is if it fails our security review. I can't sign off otherwise.
+
+Jordan: Okay. Sarah, what exactly do you need to give a green light?
+
+Sarah: SOC2 Type 2 report, written data residency guarantee, and your data retention and deletion policy.
+
+Jordan: Got it. I'll chase all three down.

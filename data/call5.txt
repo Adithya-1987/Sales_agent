@@ -1,0 +1,21 @@
+Call 5 — Acme Corp — Final Decision
+Date: April 4
+Participants: Jordan (DataFlow Sales), Sarah Chen (Acme, IT Security Lead), Mike Reynolds (Acme, VP Operations)
+
+Mike: Jordan, we're close. From my side budget is locked, including the bump to Enterprise for the residency feature. So I'm out of objections on cost.
+
+Sarah: And I've reviewed the SOC2 Type 2 — it passes. The deletion policy is acceptable. The one thing I'm still waiting on is the written data residency guarantee for the EU records specifically. You sent the US one.
+
+Jordan: You're right, I sent US-East only. You need the EU residency guarantee in writing as well.
+
+Sarah: Exactly. The moment I have the EU residency guarantee signed by your team, I can approve this. That is the last item. Everything else has cleared my review.
+
+Mike: So to be totally clear — price is done, the contract is ready, and we are one document away from signing?
+
+Sarah: Yes. One document. The EU data residency guarantee.
+
+Jordan: Understood completely. I'll have our team issue the signed EU residency guarantee. Sarah, once you have that in hand, are we good to close?
+
+Sarah: Once that's in hand, I'll approve it the same day.
+
+Jordan: Then let's get it to you today.

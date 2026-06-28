@@ -1,0 +1,23 @@
+Call 2 — Acme Corp — ROI Follow-up
+Date: March 11
+Participants: Jordan (DataFlow Sales), Mike Reynolds (Acme, VP Operations), Sarah Chen (Acme, IT Security Lead)
+
+Jordan: Mike, good to reconnect. I sent over the ROI breakdown — at your volume we projected about $61,000 in annual time savings against the $57,600 cost. And I see we have Sarah joining us today?
+
+Mike: Yeah, I pulled Sarah in from IT. The numbers look better than I expected, I'll admit. The cost still stings but I can see the argument.
+
+Sarah: Before we go further on price — Jordan, where is our data actually processed? We move customer records through these workflows.
+
+Jordan: Great question. Processing happens in our cloud, US-East region by default.
+
+Sarah: Is that region SOC2 certified? And do you support data residency controls?
+
+Jordan: We are SOC2 — I'd have to confirm the specifics on residency and get back to you.
+
+Mike: Let's not get too deep in the weeds, Sarah. The main thing I'm wrestling with is still whether we can justify $4,800 a month.
+
+Sarah: Understood, I just want to flag it early.
+
+Jordan: Both totally valid. Mike, I'll keep working the pricing angle. Sarah, I'll get you firm answers on SOC2 scope and residency.
+
+Mike: Sounds good. Price is still the thing I have to sell internally though.
